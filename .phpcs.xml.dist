@@ -34,11 +34,9 @@
         </properties>
     </rule>
 
-    <!-- special settings for tests and bootstrap -->
-    <exclude-pattern>*/tests/temp/*</exclude-pattern>
+    <!-- special settings for tests -->
     <rule ref="PSR1.Files.SideEffects">
         <exclude-pattern>*.phpt</exclude-pattern>
-        <exclude-pattern>*/bootstrap.php</exclude-pattern>
     </rule>
     <rule ref="PSR1.Files.SideEffects.FoundWithSymbols">
         <exclude-pattern>src/compatibility.php</exclude-pattern>
